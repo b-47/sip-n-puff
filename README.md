@@ -1,4 +1,4 @@
 # Sip-N-Puff Mouse
 
 ## License
-[GPLv3][./LICENSE]
+[GPLv3](./LICENSE)
